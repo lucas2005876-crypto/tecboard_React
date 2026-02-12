@@ -1,0 +1,12 @@
+.botao-form {
+  width: 128px;
+  height: 35px;
+  background: #17d9b1;
+  border-radius: 8px;
+  margin: 32px auto;
+}
+
+.botao-form:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
